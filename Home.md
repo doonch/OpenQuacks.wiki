@@ -1,4 +1,6 @@
-Welcome to the OpenQuacks wiki!
+Welcome to the OpenQuacks wiki! Play the game at: https://doonch.github.io/OpenQuacks
+
+If playing from a tablet or phone, use "save to home screen" -> "Web App".
 
 # The Characters
 
