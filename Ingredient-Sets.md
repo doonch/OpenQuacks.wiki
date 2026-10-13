@@ -1,6 +1,6 @@
 # 📖 OpenQuacks Ingredient Sets
 
-OpenQuacks currently features two distinct sets of ingredient rules (or "books") that you can toggle in the settings menu. Changing the rule set completely alters the synergy, economy, and flow of the game!
+OpenQuacks currently features four distinct sets of ingredient rules (or "books") that you can toggle in the settings menu. Changing the rule set completely alters the synergy, economy, and flow of the game!
 
 ## 📗 Set 1: Beginner Friendly
 
@@ -72,3 +72,26 @@ Ingredients & Effects
 * **Ghost (Blue)**: End of Round: Upgrade 1 token. 1 Ghost = 1-value upgrades to 2-value. 2 Ghosts = 2-value upgrades to 4-value. 3+ Ghosts = 1-value upgrades to 4-value.
 * **Moth (Purple)**: End of Round: Gain 1 Droplet if you have more Moths than 1 player, or +1 Droplet & +1 Ruby if you have more Moths than 2 players.
 * **Crow Skull (Black)**: Immediately gain 1 Ruby if placed on a Ruby space. *(Immediate)*
+
+## ⚡ Set 4: High Stakes & Tempo
+
+Summary: Set 4 brings tactical bag manipulation, tempo acceleration, and fierce competition to the cauldron. Instead of passive safety or pure luck, this set hands players active tools to sculpt their draw sequence in real time. Between peering ahead into your bag with Ghosts, actively extracting Boomberries back out of the cauldron with Mandrakes, and racing opponents for Crow Skull majorities, Set 4 demands sharp tactical foresight and rewards high-tempo play.
+
+Strategy: Tips for Playing Set 4
+* **The Mandrake Cleansing Trick:** Mandrakes (Yellow) are one of the most unique tempo tools in the game. Unlike other sets where Mandrakes soften white chips or grant rubies, Set 4 Mandrakes physically remove the preceding Boomberry from the cauldron and return it to your bag—immediately lowering your current white explosion tally. Dropping a Mandrake right after a dangerous 2- or 3-value Boomberry lets you take aggressive risks and instantly wipe away the danger.
+* **Gaze with the Ghosts:** Ghost (Blue) gives you the "Ghost Gaze" power: peek at the next 2 chips in your bag (or 4 chips with a Ghost 4) and choose exactly one to place while returning the others safely. This provides unparalleled control over your draw variance, helping you dig for game-saving ingredients or deliberately avoid an imminent explosion.
+* **Swarm the Pot with 1-Values:** Toadstools (Red) power up based on the sheer quantity of value-1 chips already in your cauldron (+1 extra space for 2+ chips, +2 extra spaces for 4+ chips). Because your starting bag is naturally packed with 1-value chips (Pumpkins, Green Spiders, White Boomberries), Toadstools provide incredible forward momentum from round 1.
+* **Spider Pairs & Clean Brews:** Spiders (Green) reward playing in pairs, granting 1 VP for every 2 Spiders in your pot. Furthermore, if you stop without exploding, you receive an extra Ruby. Picking up cheap 1- and 2-value Spiders creates a steady late-game VP and ruby engine as long as you keep your brew under control.
+* **Moth Ruby & Point Escalation:** Moths (Purple) do not require competing against other players in this set; instead, they scale directly with how many you brew. A single Moth nets 1 Ruby, two Moths award 1 Ruby & 1 VP, and three or more yield 2 Rubies & 2 VP. They are one of the fastest paths to accumulating rubies for flask refills and droplet upgrades.
+* **The Crow Skull Majority Race:** Crow Skulls (Black) pit you against every other brewer at the table. At the end of the round, the player with the strict majority of Crow Skulls earns +1 Droplet advance and +1 VP. If you tie for the most, you still receive a compensatory Ruby. Keep an eye on the players panel—if an opponent buys into Black chips, you can either contest them or let them waste purchases while you pursue uncontested Spiders and Moths.
+
+Ingredients & Effects
+
+* **Boomberry (White)**: If the total value of Boomberries in your cauldron exceeds the explosion limit (usually 7), your cauldron explodes.
+* **Pumpkin (Orange)**: Standard ingredient. Adds value to your brew but has no special effect.
+* **Toadstool (Red)**: If your cauldron already contains 2+ chips of value 1, move 1 extra space (2 extra spaces if 4+). *(Immediate)*
+* **Mandrake (Yellow)**: If the previous chip was a Boomberry, return that Boomberry to your bag, lowering your explosion count. *(Immediate)*
+* **Ghost (Blue)**: Look at the next 2 chips in your bag (4 for Ghost 4). Place 1 in your cauldron and return the rest to your bag. *(Immediate)*
+* **Spider (Green)**: End of Round: Gain 1 VP for every pair of Spiders. If your cauldron did not explode, gain +1 Ruby as well.
+* **Moth (Purple)**: End of Round: 1 Moth = 1 Ruby. 2 Moths = 1 Ruby & 1 VP. 3+ Moths = 2 Rubies & 2 VP.
+* **Crow Skull (Black)**: End of Round: Most Crow Skulls = +1 Droplet & +1 VP. Tied for most = +1 Ruby (min 1 Crow Skull).
